@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<llm-info>
+  <site>
+    <name>Udhaar Desk</name>
+    <url>https://udhaardesk.runs-on.dev/</url>
+    <language>en-IN</language>
+    <description>Udhaar Desk is a digital khata and credit-management app for Indian kirana and retail stores.</description>
+  </site>
+  <purpose>
+    Help store owners record customer credit and payments, review outstanding balances,
+    follow up on overdue dues, and collect payments using WhatsApp reminders and UPI.
+  </purpose>
+  <features>
+    <feature>Customer ledger with store-specific balances and transaction history</feature>
+    <feature>Credit and payment entries with running balances</feature>
+    <feature>Overdue dues tracking</feature>
+    <feature>WhatsApp payment reminders</feature>
+    <feature>UPI payment links and QR codes</feature>
+    <feature>Store collection and receivables reports</feature>
+  </features>
+  <pages>
+    <page url="https://udhaardesk.runs-on.dev/">Public product and Android app download information</page>
+  </pages>
+  <notes>
+    The /admin route is for authorized administration and is not public product content.
+    App version, download availability, and live review or download statistics may change;
+    consult the website for current information.
+  </notes>
+</llm-info>
