@@ -21,9 +21,4 @@
   <pages>
     <page url="https://udhaardesk.runs-on.dev/">Public product and Android app download information</page>
   </pages>
-  <notes>
-    The /admin route is for authorized administration and is not public product content.
-    App version, download availability, and live review or download statistics may change;
-    consult the website for current information.
-  </notes>
 </llm-info>
